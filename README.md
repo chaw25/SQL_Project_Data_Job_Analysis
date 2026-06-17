@@ -57,7 +57,7 @@ LIMIT
     10;
 ```
 
-![Top Paying Roles](assets\top_paying_data_analyst_roles.png) **Bar graph visualization the top 10 salaries for data analysts(ChatGPT generated this image from my sql query result)**
+![Top Paying Roles](assets/top_paying_data_analyst_roles.png)**Bar graph visualization the top 10 salaries for data analysts(ChatGPT generated this image from my sql query result)**
 
 ### 2. Skills Required for Top-Paying Data Analyst Jobs
 
