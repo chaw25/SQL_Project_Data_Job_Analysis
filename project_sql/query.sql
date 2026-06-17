@@ -1,5 +1,0 @@
--- What are the top_paying jobs for my roles?
--- What are the skills required for the top_paying jobs?
--- What are the most in demand skills for my roles?
--- What are the top skills based on salary for my roles?
--- What are the most optimal skills to learn? Optimal: High demand and high paying

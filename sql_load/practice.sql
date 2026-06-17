@@ -1,3 +1,6 @@
+-- This is my practice SQL file for the SQL Project Data Job Analysis.
+--I will be using this file to practice my SQL skills and
+--to test my queries before adding them to the final project files.
 SELECT
     *
 FROM
